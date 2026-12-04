@@ -28,6 +28,7 @@
 
 | Project | Tools | Role | Status |
 |---------|-------|------|--------|
+| 🏠 [Nivasya — student housing with IAM lifecycle](https://github.com/Sadhvika-Sunkara/Hackathon-SymAI) | Next.js · FastAPI · SQLite · RBAC | Product / AI-assisted build | ✅ [Live demo](https://nivasya.vercel.app/) |
 | 🤖 [Multi-Agent RAG System](https://github.com/Sadhvika-Sunkara/multi-agent-rag-system) | Python · LangChain · OpenAI · FAISS | AI Engineer | ✅ [Live demo](https://sadhvika-multi-agent-rag.streamlit.app) |
 | 🚗 [Victoria Road Crash Analysis](https://github.com/Sadhvika-Sunkara/victoria-road-crash-analysis) | Python · SQL · Pandas · Power BI | Data Analyst | 🟡 In progress |
 | 📊 [Job Market Analysis — 4-part ML series](https://github.com/Sadhvika-Sunkara/job-market-analysis) | Python · Scikit-learn · TF-IDF · Linear SVM | Data Scientist | ✅ [Read on Medium](https://medium.com/@sadhvikasunkara4) |
